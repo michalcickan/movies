@@ -11,6 +11,8 @@
       <change afterPath="$PROJECT_DIR$/screenshots/img_4.png" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/screenshots/img_5.png" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/src/utils/styleUtils.test.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/babel.config.js" beforeDir="false" afterPath="$PROJECT_DIR$/babel.config.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -216,7 +218,7 @@
       <updated>1759744021676</updated>
       <workItem from="1759744022692" duration="37397000" />
       <workItem from="1759837473275" duration="142000" />
-      <workItem from="1759837623343" duration="50888000" />
+      <workItem from="1759837623343" duration="51058000" />
     </task>
     <servers />
   </component>

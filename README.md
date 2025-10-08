@@ -76,10 +76,18 @@ To clear project run
 
 ## Screenshots
 
-Note: In time of taking the screenshots, "https://m.media-amazon.com/images/ stopped working,
+Note: In time of taking the screenshots, https://m.media-amazon.com/images/ stopped working,
 
-<img src="screenshots/img_1.png" alt="Screenshot 1" width="200"/>
-<img src="screenshots/img_2.png" alt="Screenshot 2" width="200"/>
-<img src="screenshots/img_3.png" alt="Screenshot 3" width="200"/>
-<img src="screenshots/img_4.png" alt="Screenshot 4" width="200"/>
-<img src="screenshots/img_5.png" alt="Screenshot 5" width="200"/>
+<p float="left">
+  <img src="screenshots/img_1.png" alt="Screenshot 1" width="200" />
+  <img src="screenshots/img_2.png" alt="Screenshot 2" width="200" />
+</p>
+
+<p float="left">
+  <img src="screenshots/img_3.png" alt="Screenshot 3" width="200" />
+  <img src="screenshots/img_4.png" alt="Screenshot 4" width="200" />
+</p>
+
+<p float="left">
+  <img src="screenshots/img_5.png" alt="Screenshot 5" width="200" />
+</p>

@@ -74,6 +74,14 @@ To clear project run
  npx expo start -c
 ```
 
+## Tests
+
+To run all tests run this command:
+
+```bash
+npm test 
+```
+
 ## Screenshots
 
 Note: In time of taking the screenshots, https://m.media-amazon.com/images/ stopped working,
